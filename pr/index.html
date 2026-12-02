@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Base UI RadioGroup tab stop repro</title>
+    <style>
+      body { font-family: system-ui, sans-serif; padding: 24px; line-height: 1.5; }
+      [role='radiogroup'] { display: flex; gap: 8px; margin: 12px 0; }
+      [role='radio'] { border: 1px solid #888; padding: 4px 12px; border-radius: 4px; }
+      [role='radio'][data-checked] { background: #222; color: #fff; }
+      :focus-visible { outline: 3px solid #f60; outline-offset: 2px; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

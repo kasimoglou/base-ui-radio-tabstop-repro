@@ -1,0 +1,17 @@
+{
+  "name": "base-ui-radio-tabstop-pr",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite"
+  },
+  "dependencies": {
+    "@base-ui/react": "https://pkg.pr.new/mui/base-ui/@base-ui/react@6193",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "vite": "^6.3.0"
+  }
+}
